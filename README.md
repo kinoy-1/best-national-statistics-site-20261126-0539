@@ -1,8 +1,8 @@
 # Angka Nusantara — Portal Statistik Indonesia
 
-![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)
-![Rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/kinoy-1/best-national-statistics-site-20261126-0539/rank.svg)
-![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/kinoy-1/best-national-statistics-site-20261126-0539/reward.svg)
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![Rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/kinoy-1/best-national-statistics-site-20261126-0539/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard)
+[![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/kinoy-1/best-national-statistics-site-20261126-0539/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 Bounty: https://make.fun/bounty/best-national-statistics-site-20261126-0539
 
