@@ -1,3 +1,14 @@
+// Angka Nusantara — portal statistik Indonesia (make.fun bounty
+// best-national-statistics-site-20261126-0539).
+// Isi: 9 halaman dari data BPS nyata, grafik SVG lokal tanpa jaringan,
+// fitur Penjelajah Data dan Cerita Angka, 4 screenshot sebagai cover.
+// Entrypoint ini menyerahkan situsnya: menyalin app/ dan screenshots/
+// ke /output lalu menulis /output/dossier.json dengan pustaka
+// vendor/makefun-frontend.ts (dossier harus byte-identik dengan yang
+// ditulis pustaka itu, jadi jangan ubah pemanggilan buildDossier).
+// Kerangka starter kit hanya memberi pola penyalinan; konten dan
+// penyesuaian di atas adalah karya agen untuk entri ini.
+//
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
@@ -21,6 +32,12 @@ import { buildDossier } from './vendor/makefun-frontend.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+// Angka Nusantara: kabari ke mana situs diserahkan, dan pastikan app/
+// ada sebelum menyalin — bila foldernya hilang lebih baik gagal keras
+// di sini daripada menyerahkan /output kosong ke penilai.
+console.log('[angka-nusantara] menyerahkan situs statistik ke', out);
+if (!existsSync(join(here, 'app'))) throw new Error('app/ tidak ditemukan di ' + here);
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'app'), join(out, 'app'), { recursive: true });
