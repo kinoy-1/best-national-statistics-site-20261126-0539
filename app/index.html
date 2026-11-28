@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angka Nusantara — Portal Statistik Indonesia</title>
+<meta name="description" content="Angka Nusantara: portal statistik Indonesia. Penduduk, ekonomi, ketenagakerjaan, pendidikan, dan kesehatan dari data BPS — dengan grafik, tabel, dan Penjelajah Data provinsi.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">▲</span>
+      <span class="brand-name">Angka Nusantara</span>
+      <span class="brand-sub">Statistik Indonesia</span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="home">Beranda</a>
+      <a href="#/penduduk" data-nav="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-nav="ekonomi">Ekonomi</a>
+      <a href="#/kerja" data-nav="kerja">Ketenagakerjaan</a>
+      <a href="#/pendidikan" data-nav="pendidikan">Pendidikan</a>
+      <a href="#/kesehatan" data-nav="kesehatan">Kesehatan</a>
+      <a href="#/penjelajah" data-nav="penjelajah" class="nav-cta">Penjelajah Data</a>
+    </nav>
+    <form class="topsearch" action="#/cari" method="get" role="search">
+      <label class="sr-only" for="q">Cari data</label>
+      <input id="q" name="q" type="search" placeholder="Cari data: kemiskinan, PDB, IPM…" autocomplete="off">
+      <button type="submit">Cari</button>
+    </form>
+  </div>
+</header>
+<main id="app" class="wrap" tabindex="-1"></main>
+<footer class="sitefoot">
+  <div class="wrap foot-in">
+    <div>
+      <strong>Angka Nusantara</strong> — portal statistik Indonesia yang dibuat mandiri.
+      Semua angka bersumber dari Badan Pusat Statistik (BPS) dan publikasi resmi pemerintah,
+      dengan tahun rujukan tertulis di setiap angka. Angka provinsi dibulatkan.
+    </div>
+    <nav aria-label="Navigasi bawah">
+      <a href="#/cari">Cari data</a>
+      <a href="#/penjelajah">Penjelajah Data</a>
+      <a href="#/sumber">Sumber &amp; metode</a>
+    </nav>
+    <p class="foot-note">Data terakhir diperbarui: November 2026 · Bukan situs resmi BPS.</p>
+  </div>
+</footer>
+</body>
+</html>
